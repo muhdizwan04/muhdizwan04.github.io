@@ -1038,6 +1038,9 @@ section { position: relative; }
     gap: 16px;
 }
 
+/* phone screenshots: narrower columns so four fit side by side */
+#imageModal .shots.tall { grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); }
+
 #imageModal img {
     width: 100%;
     border: 1px solid var(--line);
@@ -1562,9 +1565,6 @@ section { position: relative; }
 }
 .card:hover .card-shot { border-color: var(--line-strong); }
 .card:hover .card-shot img { transform: scale(1.04); }
-/* a logo, not a screenshot: show it whole on white */
-.card-shot.logo { background: #fff; cursor: pointer; }
-.card-shot.logo img { object-fit: contain; object-position: center; padding: 14%; }
 
 @media (min-width: 768px) {
     .card:has(.card-shot) { grid-template-columns: 340px 1fr; }

@@ -186,6 +186,11 @@
         instrak: ['Instrak Venture — Interface Preview', [
             ['instrak_landing.png', 'Instrak Venture website home page'],
             ['instrak_admin.png', 'Instrak Venture admin dashboard']]],
+        ppasapp: ['PPAS iOS App — App Store Screenshots', [
+            ['exp/ppas-app-1.jpg', 'PPAS app home page'],
+            ['exp/ppas-app-2.jpg', 'PPAS app event booking list'],
+            ['exp/ppas-app-3.jpg', 'PPAS app event details'],
+            ['exp/ppas-app-4.jpg', 'PPAS app event booking form']], 'tall'],
         ppas: ['Admin PPAS — Interface Preview', [
             ['sswebsiteppas01.png', 'Admin PPAS dashboard screenshot 1'],
             ['sswebsiteppas03.png', 'Admin PPAS dashboard screenshot 2'],
@@ -197,6 +202,7 @@
         modalTitle.textContent = set[0];
         modal.setAttribute('aria-label', set[0]);
         modalShots.innerHTML = '';
+        modalShots.classList.toggle('tall', set[2] === 'tall');
         set[1].forEach(function (shot) {
             var img = document.createElement('img');
             img.src = shot[0];
