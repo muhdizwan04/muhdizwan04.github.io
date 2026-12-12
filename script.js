@@ -113,10 +113,9 @@
                 t = Math.max(0, Math.min(1, t));
 
                 card.style.transform = 'scale(' + (1 - t * 0.05).toFixed(4) + ')';
-                // Timeline cards sit almost exactly on top of each other, so a
-                // see-through card lets the one underneath bleed through. Keep
-                // their background solid and dim only the text (see style.css).
-                if (stack.inner) card.style.opacity = (1 - t * 0.38).toFixed(3);
+                // Cards sit almost exactly on top of each other, so a see-through
+                // card lets the one underneath bleed through. Keep every card's
+                // background solid and dim only its content (see style.css).
                 // photos fade out faster than the card, so a covered card's
                 // photo never shows through the semi-transparent one on top
                 card.style.setProperty('--covered', t.toFixed(3));
@@ -175,11 +174,35 @@
     });
 
     /* ---------------------------------------------------------
-       6. Admin PPAS screenshot modal
+       6. Client work screenshot modal (one modal, a set per project)
        --------------------------------------------------------- */
     var modal = document.getElementById('imageModal');
+    var modalTitle = modal.querySelector('h4');
+    var modalShots = modal.querySelector('.shots');
+    var shotSets = {
+        niskala: ['Niskala.Pic — Interface Preview', [
+            ['exp/niskala-hero.jpg', 'Niskala.Pic landing page hero'],
+            ['exp/niskala-packages.jpg', 'Niskala.Pic wedding packages']]],
+        instrak: ['Instrak Venture — Interface Preview', [
+            ['instrak_landing.png', 'Instrak Venture website home page'],
+            ['instrak_admin.png', 'Instrak Venture admin dashboard']]],
+        ppas: ['Admin PPAS — Interface Preview', [
+            ['sswebsiteppas01.png', 'Admin PPAS dashboard screenshot 1'],
+            ['sswebsiteppas03.png', 'Admin PPAS dashboard screenshot 2'],
+            ['sswebsiteppas02.png', 'Admin PPAS dashboard screenshot 3']]]
+    };
 
-    window.openModal = function () {
+    window.openModal = function (key) {
+        var set = shotSets[key] || shotSets.ppas;
+        modalTitle.textContent = set[0];
+        modal.setAttribute('aria-label', set[0]);
+        modalShots.innerHTML = '';
+        set[1].forEach(function (shot) {
+            var img = document.createElement('img');
+            img.src = shot[0];
+            img.alt = shot[1];
+            modalShots.appendChild(img);
+        });
         modal.classList.add('open');
         document.body.style.overflow = 'hidden';
     };

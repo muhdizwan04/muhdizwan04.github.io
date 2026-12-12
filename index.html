@@ -225,13 +225,16 @@
                         <span>13 entries</span>
                     </div>
                     <ol class="tl tl-stack">
-                        <li class="tl-now" style="--i:0">
-                            <span class="tl-when">19 Nov 2026 · Upcoming</span>
+                        <li style="--i:0">
+                            <span class="tl-when">19 Nov 2026</span>
                             <h5>Invited panellist — Podcast: Inspirepreneur Talk</h5>
                             <p>"Sembang Alumni: Dari UiTM ke Dunia Keusahawanan" by Kelab Keusahawanan FSKM
-                                (BIZVENTURE@FSKM), sharing my journey and advice on building a business as a student.</p>
-                            <button class="tl-pic" type="button" aria-label="View photo: Invited panellist — Podcast: Inspirepreneur Talk">
-                                <img src="exp/talk-poster.jpg" alt="Inspirepreneur Talk poster" loading="lazy" class="top">
+                                (BIZVENTURE@FSKM). My first time as a panellist: I shared my journey and advice on
+                                building a business as a student, with over 800 people on Google Meet.</p>
+                            <button class="tl-pic tl-pic-2" type="button" aria-label="View photos: Invited panellist — Podcast: Inspirepreneur Talk">
+                                <img src="exp/talk-meet.jpg" alt="The Inspirepreneur Talk on Google Meet, with 844 people in the call" loading="lazy">
+                                <img src="exp/talk-poster.jpg" alt="" loading="lazy" class="top">
+                                <span class="tl-pic-n">2 photos</span>
                             </button>
                         </li>
                         <li class="tl-now" style="--i:1">
@@ -553,14 +556,14 @@
         <div class="wrap">
             <div class="sec-head">
                 <div>
-                    <p class="eyebrow" data-reveal>03 &nbsp;/&nbsp; Work</p>
+                    <p class="eyebrow" data-reveal>03 &nbsp;/&nbsp; Client Work</p>
                     <h2 class="sec-title split" data-split style="margin-top:22px">
-                        <span class="line"><i>Digital</i></span>
-                        <span class="line"><i class="thin">Ecosystem</i></span>
+                        <span class="line"><i>Built for</i></span>
+                        <span class="line"><i class="thin">Clients</i></span>
                     </h2>
                 </div>
-                <p class="sec-lede" data-reveal style="--d:140ms">Full-stack solutions from mobile to web
-                    administration — shipped, maintained, and used by real people.</p>
+                <p class="sec-lede" data-reveal style="--d:140ms">Websites, apps and systems built for clients — through
+                    AIZZTECH, and during my industrial training at PPAS.</p>
             </div>
 
             <div class="stack">
@@ -568,11 +571,52 @@
                 <div class="stack-item">
                     <article class="card" data-reveal>
                         <div>
-                            <p class="card-num">01 / Mobile</p>
+                            <p class="card-num">01 / Web</p>
+                            <div class="card-tile" style="margin-top:18px"><i class="fas fa-camera"></i></div>
+                        </div>
+                        <div>
+                            <span class="tag">AIZZTECH client · Live</span>
+                            <h3>Niskala.Pic</h3>
+                            <p>A bilingual (BM/EN) landing page for a wedding and convocation photographer in Kelantan and Terengganu. I designed and
+                                built the whole site: a film-roll portfolio, wedding packages with a "build your own" picker, a
+                                before/after editing slider and booking straight to WhatsApp.</p>
+                            <div class="btn-row">
+                                <a class="btn" href="https://www.niskalapic.com" target="_blank"
+                                    rel="noopener noreferrer">Visit niskalapic.com <i class="fas fa-arrow-up-right-from-square" style="font-size:11px"></i></a>
+                                <button class="btn btn-ghost" onclick="openModal('niskala')">See some images</button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="stack-item">
+                    <article class="card" data-reveal>
+                        <div>
+                            <p class="card-num">02 / Web</p>
+                            <div class="card-tile" style="margin-top:18px"><i class="fas fa-globe"></i></div>
+                        </div>
+                        <div>
+                            <span class="tag">AIZZTECH client · Not finished</span>
+                            <h3>Instrak Venture</h3>
+                            <p>A website redesign for an investment firm, with a backend and an admin dashboard so the team can manage pages,
+                                services, news and investor enquiries themselves. I handled the requirements, UI/UX, front end,
+                                backend and database. The project stopped before launch, so it is not public.</p>
+                            <div class="btn-row">
+                                <button class="btn" onclick="openModal('instrak')">See some images</button>
+                                <button class="btn btn-ghost" disabled style="opacity:.55;cursor:default">Jan — Apr 2026</button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="stack-item">
+                    <article class="card" data-reveal>
+                        <div>
+                            <p class="card-num">03 / Mobile</p>
                             <div class="card-tile" style="margin-top:18px"><i class="fab fa-apple"></i></div>
                         </div>
                         <div>
-                            <span class="tag">Mobile Innovation</span>
+                            <span class="tag">Industrial training · PPAS</span>
                             <h3>PPAS</h3>
                             <p>A native iOS app built in Swift and SwiftUI with Firebase, launched on the Apple App Store. Built during
                                 my industrial training at Perbadanan Perpustakaan Awam Selangor, alongside the PPAS Staff Website and RATU
@@ -580,8 +624,7 @@
                                 certification.</p>
                             <div class="btn-row">
                                 <a class="btn" href="https://apps.apple.com/my/app/ppas/id6752301341" target="_blank"
-                                    rel="noopener noreferrer">View on App Store <i
-                                        class="fas fa-arrow-up-right-from-square" style="font-size:11px"></i></a>
+                                    rel="noopener noreferrer">View on App Store <i class="fas fa-arrow-up-right-from-square" style="font-size:11px"></i></a>
                                 <div class="stack-chips"><i class="fas fa-mobile-screen-button" title="Swift and SwiftUI"></i><i
                                         class="fab fa-apple" title="iOS"></i></div>
                             </div>
@@ -592,24 +635,23 @@
                 <div class="stack-item">
                     <article class="card" data-reveal>
                         <div>
-                            <p class="card-num">02 / Web</p>
+                            <p class="card-num">04 / Web</p>
                             <div class="card-tile" style="margin-top:18px"><i class="fas fa-user-shield"></i></div>
                         </div>
                         <div>
-                            <span class="tag">App Management</span>
+                            <span class="tag">Industrial training · PPAS</span>
                             <h3>Admin PPAS</h3>
                             <p>A dedicated web-based control center built to manage the PPAS ecosystem. Real-time data
                                 synchronisation, user role management, and an interface a non-technical administrator
                                 can actually operate.</p>
                             <div class="btn-row">
-                                <button class="btn" onclick="openModal()">See some images</button>
+                                <button class="btn" onclick="openModal('ppas')">See some images</button>
                                 <button class="btn btn-ghost" disabled style="opacity:.55;cursor:default">Internal
                                     access only</button>
                             </div>
                         </div>
                     </article>
                 </div>
-
 
             </div>
         </div>

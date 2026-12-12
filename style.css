@@ -1252,7 +1252,8 @@ section { position: relative; }
    a see-through card would let the entry underneath show through. */
 .tl-stack li > .tl-when,
 .tl-stack li > h5,
-.tl-stack li > p {
+.tl-stack li > p,
+.stack-item > .card > * {
     opacity: calc(1 - var(--covered, 0) * 0.6);
 }
 
