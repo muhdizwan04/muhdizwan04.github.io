@@ -113,7 +113,10 @@
                 t = Math.max(0, Math.min(1, t));
 
                 card.style.transform = 'scale(' + (1 - t * 0.05).toFixed(4) + ')';
-                card.style.opacity = (1 - t * 0.38).toFixed(3);
+                // Timeline cards sit almost exactly on top of each other, so a
+                // see-through card lets the one underneath bleed through. Keep
+                // their background solid and dim only the text (see style.css).
+                if (stack.inner) card.style.opacity = (1 - t * 0.38).toFixed(3);
                 // photos fade out faster than the card, so a covered card's
                 // photo never shows through the semi-transparent one on top
                 card.style.setProperty('--covered', t.toFixed(3));

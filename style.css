@@ -1248,6 +1248,14 @@ section { position: relative; }
 
 .tl-stack li:last-child { padding-bottom: 30px; margin-bottom: 0; }
 
+/* As the next card covers this one, dim its text, not the card itself:
+   a see-through card would let the entry underneath show through. */
+.tl-stack li > .tl-when,
+.tl-stack li > h5,
+.tl-stack li > p {
+    opacity: calc(1 - var(--covered, 0) * 0.6);
+}
+
 /* node hangs outside the card, onto the rail */
 .tl-stack li::before {
     left: -45px;
@@ -1307,6 +1315,20 @@ section { position: relative; }
     color: var(--muted);
     max-width: 46ch;
 }
+
+/* a live-site link under an entry */
+.tl p .tl-link {
+    display: table; /* own line, sized to its text */
+    margin-top: 10px;
+    color: var(--text);
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12px;
+    letter-spacing: .08em;
+    text-decoration: none;
+    border-bottom: 1px solid var(--line-strong);
+    padding-bottom: 2px;
+}
+.tl p .tl-link:hover { border-color: currentColor; }
 
 @media (min-width: 768px) {
     /* date in its own column so the card uses its full width */
